@@ -1,0 +1,8 @@
+name: astrbot_plugin_ppt_master
+display_name: PPT Master
+author: fridemn
+desc: AstrBot-oriented fork of ppt-master with a built-in skill and bundled docs.
+short_desc: Use ppt-master directly in AstrBot.
+version: 0.2.0
+repo: https://github.com/hugohe3/ppt-master
+astrbot_version: ">=4.13,<5"

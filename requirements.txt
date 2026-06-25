@@ -1,0 +1,2 @@
+# Vendored PPT Master dependency entrypoint.
+-r skills/ppt-master/requirements.txt
